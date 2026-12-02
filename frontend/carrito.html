@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16a34a">
+  <title>GranCompra - Carrito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="src/css/supermercado.css">
+</head>
+
+<body>
+
+  <header id="navbar"></header>
+
+  <main class="container">
+
+    <section class="card">
+
+      <div class="section-header">
+        <div>
+          <h2>Mi carrito</h2>
+          <p>Revisa tus productos antes de finalizar la compra</p>
+        </div>
+      </div>
+
+      <div id="carritoVacio" class="state-box hidden">
+        <div class="state-icon">🛒</div>
+        <h3>Tu carrito está vacío</h3>
+        <p>Agrega productos desde la tienda.</p>
+        <a class="btn btn-primary btn-link" href="index.html">Ir a la tienda</a>
+      </div>
+
+      <div id="carritoContenido" class="cart-layout hidden">
+
+        <div id="listaCarrito"></div>
+
+        <aside class="cart-summary">
+
+          <h3>Resumen</h3>
+
+          <div class="summary-row">
+            <span>Productos</span>
+            <strong id="resumenItems">0</strong>
+          </div>
+
+          <div class="summary-row summary-total">
+            <span>Total</span>
+            <strong id="resumenTotal">S/ 0.00</strong>
+          </div>
+
+          <button id="btnComprar" class="btn btn-primary">Finalizar compra</button>
+          <button id="btnVaciar" class="btn btn-secondary">Vaciar carrito</button>
+          <a class="btn btn-secondary btn-link" href="index.html">Seguir comprando</a>
+
+        </aside>
+
+      </div>
+
+      <div id="compraExitosa" class="state-box hidden">
+        <div class="state-icon">✅</div>
+        <h3>¡Gracias por tu compra!</h3>
+        <p id="mensajeCompra"></p>
+        <a class="btn btn-primary btn-link" href="index.html">Volver a la tienda</a>
+      </div>
+
+    </section>
+
+  </main>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div>
+      <strong>GranCompra</strong>
+      <p>Todo para tu hogar</p>
+    </div>
+    <p>© 2026 GranCompra · Proyecto de clase</p>
+  </div>
+</footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script type="module" src="src/carrito.js"></script>
+
+</body>
+
+</html>

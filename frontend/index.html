@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16a34a">
+  <title>GranCompra - Tienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="src/css/supermercado.css">
+</head>
+<body>
+
+  <header id="navbar"></header>
+
+  <!-- PORTADA -->
+  <section class="hero">
+    <div class="container hero-inner">
+
+      <div class="hero-text">
+        <span class="hero-tag">GranCompra · Tu supermercado en línea</span>
+        <h1>Todo para tu hogar, <span>en un solo clic.</span></h1>
+        <p>
+          Frutas frescas, abarrotes, lácteos y más, con promociones activas
+          cada semana. Elige, agrega al carrito y listo.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#productos" class="btn-hero btn-hero-primary">Ver productos →</a>
+          <a href="#promocionesContainer" class="btn-hero btn-hero-ghost">Ver promociones</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>+8</strong><span>Productos</span></div>
+          <div><strong>6</strong><span>Categorías</span></div>
+          <div><strong>24/7</strong><span>Compra online</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="layer l1"><span>🥛</span> Lácteos</div>
+        <div class="layer l2"><span>🍎</span> Frutas</div>
+        <div class="layer l3"><span>🌾</span> Abarrotes</div>
+        <div class="layer l4"><span>🍗</span> Carnes</div>
+        <div class="layer l5"><span>🥤</span> Bebidas</div>
+      </div>
+
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- BENEFICIOS -->
+    <section class="benefits">
+      <div class="benefit"><span>🥬</span><div><strong>Productos frescos</strong><small>Calidad todos los días</small></div></div>
+      <div class="benefit"><span>💰</span><div><strong>Mejores precios</strong><small>Promociones activas</small></div></div>
+      <div class="benefit"><span>🛒</span><div><strong>Compra fácil</strong><small>Agrega y finaliza en minutos</small></div></div>
+    </section>
+
+    <section class="card" id="productos">
+
+      <div class="section-header">
+        <div>
+          <h2>Productos</h2>
+          <p>Elige por categoría o busca por nombre</p>
+        </div>
+        <div class="search-container">
+          <input type="search" id="buscar" placeholder="Buscar producto...">
+        </div>
+      </div>
+
+      <div id="filtrosCategorias" class="chips"></div>
+
+      <div id="promocionesContainer" class="promos-container"></div>
+
+      <div id="loader" class="loader-container">
+        <div class="loader"></div>
+        <p>Cargando productos...</p>
+        <p class="loader-note">La primera vez puede tardar unos segundos.</p>
+      </div>
+
+      <div id="errorContainer" class="error-container hidden">
+        <strong>Ocurrió un problema</strong>
+        <p id="errorMessage"></p>
+        <button id="btnReintentar" class="btn btn-primary">Reintentar</button>
+      </div>
+
+      <div id="gridProductos" class="product-grid hidden"></div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>GranCompra</strong>
+        <p>Todo para tu hogar</p>
+      </div>
+      <p>© 2026 GranCompra · Proyecto de clase</p>
+    </div>
+  </footer>
+
+  <!-- Modal de detalle de producto -->
+  <div id="modalDetalle" class="modal hidden">
+    <div class="modal-content">
+      <button id="btnCerrarDetalle" class="modal-close">×</button>
+      <div id="modalDetalleBody"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script type="module" src="src/tienda.js"></script>
+
+</body>
+</html>

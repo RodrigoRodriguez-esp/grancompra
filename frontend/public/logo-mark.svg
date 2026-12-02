@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="136 92 240 336" width="240" height="336">
+  <!-- Marca sin fondo, pensada para ir dentro del círculo blanco del encabezado -->
+  <path d="M214 212V178C214 118 298 118 298 178V212" fill="none" stroke="#f59e0b" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="152" y="190" width="208" height="222" rx="34" fill="#16a34a"/>
+  <path d="M300 255A62 62 0 1 0 318 300H262" fill="none" stroke="#ffffff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
